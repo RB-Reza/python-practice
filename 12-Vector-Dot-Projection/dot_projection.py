@@ -31,7 +31,7 @@ def project_vector(v,u):
         print('Error: Vector must be the same length')
         return None
 
-
+ 
 print(dot_product([1, 2], [3, 4]))
 print(are_orthogonal([1, 0], [0, 1]))
 print(project_vector([2, 3], [1, 0]))
